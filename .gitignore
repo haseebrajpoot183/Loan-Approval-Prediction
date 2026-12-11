@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated applicant records (may contain financial information)
+new_applicants.csv
+new_applicants.xlsx
+data/new_applicants.csv
+data/new_applicants.xlsx
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
